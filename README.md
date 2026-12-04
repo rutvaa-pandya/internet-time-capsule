@@ -62,7 +62,7 @@ browser's site data may remove them.
 
 ## Project Creator
 
-**Rutva Padya**\
+**Rutva Pandya**\
 B.Tech Computer Science and Engineering, Semester 1\
 Unitedworld Institute of Technology (UIT), Karnavati University
 
