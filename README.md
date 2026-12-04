@@ -3,7 +3,7 @@
 A scrapbook-inspired website where users can write a message, save it as
 a digital time capsule, and choose a future date to open it.
 
-**Live Website:** \[[Add your website link here](https://internetimecapsule.netlify.app)\]
+**Live Website:** \[Internet Time Capsule(https://internetimecapsule.netlify.app)\]
 
 ## About the Project
 
